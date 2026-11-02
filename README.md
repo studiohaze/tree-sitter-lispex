@@ -1,6 +1,6 @@
 # tree-sitter-lispex
 
-Tree-sitter grammar for Lispex, a Lisp for decision rules that stays close to Scheme. It gives editors and tools a concrete syntax tree for `.lspx` files, together with highlight, locals, indent and injection queries.
+Tree-sitter grammar for Lispex, a safe language for business rules. It gives editors and tools a concrete syntax tree for `.lspx` files, together with highlight, locals, indent and injection queries.
 
 ## What it follows
 
