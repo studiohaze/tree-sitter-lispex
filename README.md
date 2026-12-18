@@ -79,7 +79,7 @@ or reader oracle.
 Capture `npm pack --dry-run --json` to a JSON file, then run
 `npm run package:audit -- --manifest pack.json` to inspect the selected files
 and check their public links. No tarball is published by these commands.
-The public documentation is at [Lispex](https://www.lispex.com).
+See the [Lispex 1.21 documentation](https://www.lispex.com/v1.21/en/docs) for the targeted syntax. The grammar is not a claim of Lispex 2.0 compatibility.
 
 ## Changes
 
